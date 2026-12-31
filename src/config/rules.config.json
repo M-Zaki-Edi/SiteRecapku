@@ -1,0 +1,114 @@
+{
+  "validBands": [700, 850, 900, 1800, 2100, 2300, 2600],
+  "panoramicAngles": [0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330],
+  "folderRoles": {
+    "core": ["panoramik", "panoramic", "panorama", "pano", "tower", "rru", "aau", "before", "after", "ehs"],
+    "optionalKeep": ["justifikasi", "justification", "justif", "kendala", "akses", "tambahan"],
+    "ignore": ["cico", "absen", "absensi", "check in", "check out", "checkin", "checkout", "kehadiran", "raw", "backup"]
+  },
+  "priorityKeywords": ["ok", "final", "picked", "terpilih"],
+  "ignoreFileKeywords": ["skip", "dup", "duplicate", "reject", "blur", "gagal", "batal"],
+  "phases": {
+    "JUSTIFIKASI": [
+      "justifikasi",
+      "justification",
+      "justif",
+      "just",
+      "mentok",
+      "no change",
+      "nochange"
+    ],
+    "AFTER": ["after", "aft", "sesudah"],
+    "BEFORE": ["before", "bfr", "b4", "sebelum", "eksisting", "existing"]
+  },
+  "defaultBeforeCategories": [
+    "FULL_ANT",
+    "AZIMUTH",
+    "VIEW",
+    "MTILT",
+    "ETILT",
+    "BRACKET",
+    "ANT_TYPE",
+    "ANT_HEIGHT",
+    "BOTTOM_ANT"
+  ],
+  "categories": {
+    "EHS": ["ehs", "k3", "safety", "apd", "harness", "lanyard", "helm", "helmet"],
+    "FULL_ANT": [
+      "full antenna",
+      "full antena",
+      "full atnea",
+      "full ant",
+      "fullant",
+      "antenna full",
+      "antena full",
+      "tampak antena",
+      "ant full"
+    ],
+    "BOTTOM_ANT": [
+      "bottom antenna",
+      "bottom ant",
+      "bottom",
+      "btm",
+      "feeder",
+      "jumper",
+      "connector",
+      "konektor",
+      "port",
+      "cpri",
+      "bawah"
+    ],
+    "ANT_TYPE": [
+      "type antenna",
+      "antenna type",
+      "type antena",
+      "tipe antena",
+      "ant type",
+      "anttype",
+      "type ant",
+      "tipe ant",
+      "label ant",
+      "nameplate",
+      "serial",
+      "sn",
+      "spec"
+    ],
+    "ANT_HEIGHT": [
+      "antenna height",
+      "ant height",
+      "antheight",
+      "h ant",
+      "hant",
+      "height",
+      "ketinggian",
+      "tinggi",
+      "meteran",
+      "altimeter"
+    ],
+    "TOWER": ["full tower", "fulltower", "tampak tower", "tower", "twr", "menara"],
+    "PANORAMIC": ["panoramic", "panorama", "panoramik", "pano", "pan"],
+    "BRACKET": ["bracket", "braket", "brack", "brkt", "mounting", "klem", "clamp"],
+    "MTILT": [
+      "mechanical tilt",
+      "mech tilt",
+      "mechtilt",
+      "m tilt",
+      "mtilt",
+      "tiltmeter",
+      "tilt meter",
+      "mt"
+    ],
+    "ETILT": [
+      "electrical tilt",
+      "elec tilt",
+      "electilt",
+      "e tilt",
+      "etilt",
+      "ret",
+      "et"
+    ],
+    "AZIMUTH": ["azimuth", "azm", "az", "compass", "compas", "kompas", "orientasi"],
+    "RRU": ["rru", "rfu", "rrh", "radio unit"],
+    "VIEW": ["view", "vw", "coverage", "arah pancar", "line of sight", "los"]
+  }
+}
