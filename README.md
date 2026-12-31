@@ -1,4 +1,8 @@
 # SiteRecapku
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-b4f700?style=for-the-badge&logo=vercel&logoColor=black)](https://site-recapku.vercel.app/)
+<img width="800" height="4802" alt="site-recapku vercel app_" src="https://github.com/user-attachments/assets/1a20a02c-7dca-4bad-9639-462f63d830c4" />
+<img width="687" height="892" alt="image" src="https://github.com/user-attachments/assets/2e5576d5-5be1-4090-9735-63d28f679859" />
+
 
 Aplikasi web berbasis **Next.js** dan **TypeScript** untuk mempercepat penyusunan laporan Excel audit site telekomunikasi. Cukup unggah folder foto lapangan, tempel pesan ringkasan WhatsApp dari rigger (atau isi manual), tinjau pemetaan foto pada *staging board*, lalu unduh file `.xlsx` dengan rumus bawaan template tetap utuh.
 
